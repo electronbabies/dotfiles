@@ -5,3 +5,4 @@
 --vim.g.lazyvim_picker = "telescope"
 
 vim.g.snacks_animate = false
+vim.opt.confirm = false
