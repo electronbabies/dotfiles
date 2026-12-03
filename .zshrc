@@ -1,4 +1,9 @@
 export PATH="$HOME/code/dotfiles/bin:$PATH"
+
+# Emacs-style command history navigation
+bindkey '^P' up-line-or-history
+bindkey '^N' down-line-or-history
+
 # Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.
 # Initialization code that may require console input (password prompts, [y/n]
 # confirmations, etc.) must go above this block; everything else may go below.
@@ -85,5 +90,4 @@ export SDKMAN_DIR="$HOME/.sdkman"
 # Unity CLI
 case ":${PATH}:" in *:"$HOME/.local/bin":*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
 
-# opencode
-export PATH=/home/electronbabies/.opencode/bin:$PATH
+unsetopt beep

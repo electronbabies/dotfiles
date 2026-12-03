@@ -1,0 +1,43 @@
+[global]
+
+follow = mouse
+
+width = 300
+height = (0, 300)
+
+offset = (10, 10)
+origin = top-right
+
+font = JetBrains Mono 10
+
+frame_width = 2
+separator_height = 2
+
+transparency = 10
+
+background = "#070b14"
+foreground = "#dce3f2"
+
+separator_color = frame
+
+
+[urgency_low]
+
+background = "#070b14"
+foreground = "#7f8aa0"
+frame_color = "#46546a"
+
+
+[urgency_normal]
+
+background = "#070b14"
+foreground = "#dce3f2"
+frame_color = "#7aa2f7"
+
+
+[urgency_critical]
+
+background = "#070b14"
+foreground = "#dce3f2"
+frame_color = "#c94f5c"
+timeout = 0

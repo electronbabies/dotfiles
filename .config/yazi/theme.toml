@@ -1,0 +1,101 @@
+# Moonlit Night
+
+[app]
+overall = { bg = "#070b14" }
+
+[mgr]
+cwd = { fg = "#dce3f2", bold = true }
+
+find_keyword = { fg = "#e0a85c", bold = true }
+find_position = { fg = "#6f7b91" }
+
+symlink_target = { fg = "#7dcfff", italic = true }
+
+marker_copied = { fg = "#8fcf8f", bg = "#8fcf8f" }
+marker_cut = { fg = "#c94f5c", bg = "#c94f5c" }
+marker_marked = { fg = "#bb9af7", bg = "#bb9af7" }
+marker_selected = { fg = "#bb9af7", bg = "#bb9af7" }
+
+count_copied = { fg = "#070b14", bg = "#8fcf8f", bold = true }
+count_cut = { fg = "#070b14", bg = "#c94f5c", bold = true }
+count_selected = { fg = "#070b14", bg = "#bb9af7", bold = true }
+
+border_symbol = "│"
+border_style = { fg = "#202a3b" }
+
+[indicator]
+parent = { fg = "#6f7b91" }
+current = { fg = "#e0a85c", bold = true }
+preview = { fg = "#7aa2f7" }
+
+padding = { open = "▐", close = "▌" }
+
+[tabs]
+active = { fg = "#070b14", bg = "#7aa2f7", bold = true }
+inactive = { fg = "#7f8aa0", bg = "#070b14" }
+
+sep_inner = { open = "", close = "" }
+sep_outer = { open = "", close = "" }
+
+[mode]
+normal_main = { fg = "#070b14", bg = "#7aa2f7", bold = true }
+normal_alt = { fg = "#9ecbff", bg = "#101522" }
+
+select_main = { fg = "#070b14", bg = "#bb9af7", bold = true }
+select_alt = { fg = "#c8a9ff", bg = "#101522" }
+
+unset_main = { fg = "#070b14", bg = "#e0a85c", bold = true }
+unset_alt = { fg = "#e0a85c", bg = "#101522" }
+
+[status]
+overall = { fg = "#a9b4c8", bg = "#070b14" }
+
+sep_left = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+perm_type = { fg = "#7aa2f7" }
+perm_read = { fg = "#8fcf8f" }
+perm_write = { fg = "#e0a85c" }
+perm_exec = { fg = "#c94f5c" }
+perm_sep = { fg = "#4f5b70" }
+
+progress_label = { fg = "#dce3f2", bold = true }
+progress_normal = { fg = "#7aa2f7", bg = "#202a3b" }
+progress_error = { fg = "#c94f5c", bg = "#202a3b" }
+
+[which]
+border = { fg = "#7aa2f7" }
+mask = { bg = "#070b14" }
+cand = { fg = "#e0a85c", bold = true }
+rest = { fg = "#6f7b91" }
+desc = { fg = "#dce3f2" }
+
+separator = "  "
+separator_style = { fg = "#202a3b" }
+
+[filetype]
+rules = [
+    # Images
+    { mime = "image/*", fg = "#bb9af7" },
+
+    # Audio / video
+    { mime = "{audio,video}/*", fg = "#e0a85c" },
+
+    # Archives
+    { mime = "application/{zip,gzip,x-tar,x-bzip*,x-7z-compressed,x-rar}", fg = "#d9a441" },
+
+    # Text / source-ish files
+    { mime = "text/*", fg = "#8fcf8f" },
+
+    # Symlinks
+    { url = "*", is = "link", fg = "#7dcfff" },
+
+    # Orphaned links
+    { url = "*", is = "orphan", fg = "#c94f5c" },
+
+    # Directories
+    { url = "*/", fg = "#dce3f2", bold = true },
+
+    # Everything else
+    { url = "*", fg = "#dce3f2" },
+]

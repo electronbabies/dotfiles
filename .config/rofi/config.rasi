@@ -1,0 +1,115 @@
+* {
+    font: "JetBrains Mono 12";
+
+    background:     #070b14;
+    background-alt: #101522;
+
+    foreground:     #dce3f2;
+    muted:          #6f7b91;
+
+    blue:           #7aa2f7;
+    ice:            #9ecbff;
+    violet:         #bb9af7;
+    gold:           #e0a85c;
+    red:            #c94f5c;
+}
+
+window {
+    transparency: "real";
+    location: center;
+    anchor: center;
+
+    width: 640px;
+
+    background-color: @background;
+    border: 2px;
+    border-color: @blue;
+    border-radius: 12px;
+
+    padding: 18px;
+}
+
+mainbox {
+    background-color: transparent;
+    spacing: 14px;
+}
+
+inputbar {
+    background-color: @background-alt;
+    text-color: @foreground;
+
+    border-radius: 8px;
+    padding: 10px 14px;
+    spacing: 10px;
+}
+
+prompt {
+    text-color: @gold;
+    padding: 0px 8px 0px 0px;
+}
+
+entry {
+    text-color: @foreground;
+    placeholder: "Launch...";
+    placeholder-color: @muted;
+}
+
+listview {
+    background-color: transparent;
+
+    columns: 1;
+    lines: 8;
+
+    spacing: 4px;
+    scrollbar: false;
+
+    fixed-height: false;
+}
+
+element {
+    background-color: transparent;
+    text-color: @foreground;
+
+    border-radius: 8px;
+    padding: 9px 12px;
+    spacing: 12px;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color: @foreground;
+}
+
+element alternate.normal {
+    background-color: transparent;
+    text-color: @foreground;
+}
+
+element selected.normal {
+    background-color: @blue;
+    text-color: @background;
+}
+
+element-icon {
+    size: 28px;
+    background-color: transparent;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    vertical-align: 0.5;
+}
+
+message {
+    background-color: @background-alt;
+    text-color: @foreground;
+
+    border-radius: 8px;
+    padding: 10px;
+}
+
+textbox {
+    background-color: transparent;
+    text-color: @foreground;
+}

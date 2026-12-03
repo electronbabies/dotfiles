@@ -1,0 +1,6 @@
+[Unit]
+Description=Arch workstation Restic backup
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/backup-arch-restic.sh

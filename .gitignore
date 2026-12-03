@@ -1,0 +1,39 @@
+# Configuration backups
+*.bak
+*.bak-*
+*.backup
+*.backup-*
+*.orig
+*~
+
+# Editor temporary files
+*.swp
+*.swo
+*.tmp
+
+# Operating system artifacts
+.DS_Store
+Thumbs.db
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.kdbx
+*.sql
+*.sql.gz
+**/backup-secrets/
+**/.ssh/
+
+# Generated application state
+.config/mozc/
+.config/fcitx5/cached_layouts
+.config/cliphist/
+.config/opencode/auth.json
+.local/share/opencode/
+.local/share/cliphist/
+
+# Local backup directories
+.dotfiles-backup/

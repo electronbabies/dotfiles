@@ -1,0 +1,7 @@
+[mgr]
+prepend_keymap = [
+    { on = ["g", "s"], run = "cd ~/Pictures/Screenshots", desc = "Go to Screenshots" },
+    { on = ["g", "r"], run = "cd ~/code/reports", desc = "Go to Reports" },
+    { on = ["g", "c"], run = "cd ~/code", desc = "Go to Code" },
+    { on = ["g", "C"], run = "cd ~/.config", desc = "Go to Config" },
+]
